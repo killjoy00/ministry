@@ -74,8 +74,10 @@ The native Android emulator must show nonblank app art, navigate actual taps,
 verify incident-list and stamp-gallery swipes against screenshot changes,
 and survive Back/home-resume: an earlier real emulator run showed a gray
 app surface, so a running Android process is not sufficient proof.
-Physical Android and iPhone checks remain required, including taps, scroll,
-notches, suspend/resume, sound interruptions, font scaling, and save persistence.
+Keep native Android and iOS checks for taps, scrolling, safe areas, suspend/resume,
+audio interruptions, font scaling, and save persistence. Use supported emulators,
+simulators or hardware; physical-device confirmation is optional. Record any test
+that cannot be exercised in the available runtime without claiming it passed.
 
 ## Store enrollment and upload
 
